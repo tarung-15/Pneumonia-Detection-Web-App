@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, "Segoe UI", sans-serif;
+}
+
+body {
+  background: #eef3f7;
+  color: #142337;
+}
+
+button, label[for] { cursor: pointer; }
+button:disabled { cursor: default; }
+:focus-visible { outline: 3px solid #0f766e; outline-offset: 4px; }
+
+@media print {
+  @page { margin: 14mm; }
+  body { background: white; color: black; print-color-adjust: exact; }
+  .print-hidden { display: none !important; }
+  .workstation-header { background: white !important; color: black !important; border-color: #cbd5e1; }
+  .workstation-main { padding: 0 !important; }
+  .workspace-grid { display: block !important; }
+  .assessment { margin-top: 10mm; box-shadow: none; }
+  .assessment-frames { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .assessment figure { break-inside: avoid; }
+}

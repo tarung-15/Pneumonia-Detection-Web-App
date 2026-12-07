@@ -1,0 +1,7 @@
+Django==5.2.19
+djangorestframework==3.18.3
+django-cors-headers==4.9.0
+numpy==2.4.6
+Pillow==13.0.0
+scikit-learn==1.9.1
+pytest==9.2.0

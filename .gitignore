@@ -1,0 +1,12 @@
+.venv/
+.venv-cpu/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.env*
+*.log
+ml_pipeline/data/*
+!ml_pipeline/data/.gitkeep
+ml_pipeline/models/*
+!ml_pipeline/models/.gitkeep
