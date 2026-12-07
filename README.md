@@ -40,7 +40,7 @@ The checkpoint caught **837 of 850** pneumonia-labeled images and flagged **23 o
 
 ## Dataset and limitations
 
-The Kaggle archive contains frontal chest X-rays from children ages 1–5. We removed 32 extra exact copies from 5,856 images and kept matching filename groups together across training, validation, calibration reserve, and test splits. Filename grouping reduces known leakage risks. Verified patient linkage and performance at other hospitals or on adults are unavailable. The confidence shown is an uncalibrated model score. Grad-CAM highlights regions that influenced a prediction.
+The Kaggle archive contains chest X-rays. We removed 32 extra exact copies from 5,856 images and kept matching filename groups together across training, validation, calibration reserve, and test splits. Filename grouping reduces known leakage risks. Verified patient linkage and performance at other hospitals or on adults are unavailable. The confidence shown is an uncalibrated model score. Grad-CAM highlights regions that influenced a prediction.
 
 - Dataset and screenshots: D. S. Kermany et al., *Identifying Medical Diagnoses and Treatable Diseases by Image-Based Deep Learning*, distributed as Chest X-Ray Images (Pneumonia). The screenshots include resized grayscale example images and generated heatmap overlays. [Kaggle dataset](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia) · [Original data](https://data.mendeley.com/datasets/rscbjbr9sj/2) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - DenseNet and chest X-ray research background. [DenseNet paper](https://arxiv.org/abs/1608.06993) · [CheXNet paper](https://arxiv.org/abs/1711.05225)
