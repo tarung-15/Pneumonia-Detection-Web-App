@@ -1,10 +1,24 @@
-﻿# PneumoAI | Chest X-ray research workstation
+# PneumoAI | Chest X-ray research workstation
 
 PneumoAI is a local, end-to-end machine learning demo. Upload a de-identified chest radiograph to see a **Normal** or **Pneumonia** model prediction, both class scores, and an interactive Grad-CAM overlay. The same interface shows how the model was built and how it performed on held-out images.
 
 **For academic and research purposes only. Clinical diagnosis is outside the scope of this project.**
 
 ![PneumoAI upload workspace with an empty assessment panel](docs/screenshots/workspace.png)
+
+## Tech stack
+
+| Area | Technologies | Role |
+|---|---|---|
+| Languages and runtimes | Python 3.11, JavaScript (JSX), Node.js, HTML, CSS | Training, API, browser UI, and build scripts |
+| Machine learning | PyTorch 2.9.1, Torchvision 0.24.1, ImageNet-pretrained DenseNet121 | Transfer learning and two-class inference |
+| Data and evaluation | NumPy, Pillow, scikit-learn | Image decoding and resizing, array processing, grouped splitting, and evaluation metrics |
+| Explainability and charts | Grad-CAM, Pillow, Base64, native SVG | Image overlays, browser display, and ROC visualization |
+| Backend | Django 5.2, Django REST Framework, django-cors-headers | Multipart prediction API and local cross-origin configuration |
+| Frontend | React 19, React DOM, Vite 7, Tailwind CSS 4, Lucide React | Interactive workstation, styling, and icons |
+| Verification | pytest, Django system checks, Python HTTP smoke test, headless Microsoft Edge via Chrome DevTools Protocol | Model, API, and browser workflow tests |
+| Reproducibility and delivery | pip, Python venv, npm lockfile, PowerShell, Git, GitHub | Dependency management, local startup, and source publishing |
+| Training data | Kaggle Chest X-Ray Images (Pneumonia) | Labeled radiographs for training, validation, and testing |
 
 ## What the app does
 
